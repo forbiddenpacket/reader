@@ -16,8 +16,8 @@
   "dependencies": {
     "@hono/zod-openapi": "^1.4.0",
     "@scalar/hono-api-reference": "^0.10.20",
-    "@toon-format/toon": "^2.3.0",
-    "hono": "^4.12.23",
+    "@toon-format/toon": "^2.3.1",
+    "hono": "^4.13.16",
     "linkedom": "^0.18.12",
     "turndown": "^7.2.4",
     "turndown-plugin-gfm": "^1.0.2",
@@ -33,5 +33,13 @@
     "tsx": "^4.21.0",
     "typescript": "^6.0.3",
     "wrangler": "^4.4.0"
+  },
+  "overrides": {
+    "tinypool": "2.1.2",
+    "sharp": "0.35.5",
+    "undici": "7.30.1",
+    "ws": "8.21.0",
+    "esbuild": "0.28.1",
+    "nanoid": "5.1.16"
   }
 }
